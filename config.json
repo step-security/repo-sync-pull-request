@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "repo-sync/pull-request",
+    "synced_tag": "v2.12.1",
+    "synced_commit": "7e79a9f5dc3ad0ce53138f01df2fad14a04831c5",
+    "archived": true
+  }
+}
